@@ -13,4 +13,4 @@ Welcome to the java_cheatsheet wiki!
 9. Список пакетов Java -- [https://docs.oracle.com/javase/8/docs/api/](https://docs.oracle.com/javase/8/docs/api/)
 10. java.lang -- основной пакет Java.
 
-## 1. Основы объектно-ориентированного программирования (ООП)
+## 1. Основы объектного подхода (ОП)
