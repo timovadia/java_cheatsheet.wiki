@@ -12,3 +12,5 @@ Welcome to the java_cheatsheet wiki!
 8. Java Development Kit (JDK) -- комплект разработчика Java приложений (от Oracle Corporation). Включает в себя javac, JCL, JRE, документацию, примеры и утилиты. В состав JDK не входит интегрированная среда разработки (IDE) на Java. Доступны полные исходные тексты JDK, включая исходные тексты javac -- opensource проект [OpenJDK](https://openjdk.java.net/).
 9. Список пакетов Java -- [https://docs.oracle.com/javase/8/docs/api/](https://docs.oracle.com/javase/8/docs/api/)
 10. java.lang -- основной пакет Java.
+
+## 1. Основы объектно-ориентированного программирования (ООП)
